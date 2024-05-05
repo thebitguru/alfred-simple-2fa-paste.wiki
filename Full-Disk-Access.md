@@ -1,0 +1,1 @@
+This script functions by reading the incoming messages stored in the Messages database on the disk (~/Library/Messages/chat.db). Alfred has to have the Full Disk Access permission to do this as explained in the Alfred documentation at https://www.alfredapp.com/help/getting-started/permissions/#full-disk
